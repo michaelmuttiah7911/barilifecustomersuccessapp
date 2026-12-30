@@ -3,6 +3,7 @@ import '@fontsource/prompt/latin-700.css'
 import '@fontsource/inter/latin-400.css'
 import '@fontsource/inter/latin-500.css'
 import './style.css'
+import LOGO from './logo.png'
 import { TRACKER_DAYS, VITAMINS, REWARDS } from './config.js'
 import {
   toKey, fromKey, addDays, lastDay, canMark, countMarked, buildCalendar, rewardFor, nextReward,
@@ -14,7 +15,6 @@ const app = document.querySelector('#app')
 const dialog = document.querySelector('#reward')
 const notice = document.querySelector('#notice')
 
-const LOGO = 'https://cdn.shopify.com/s/files/1/0916/5330/8705/files/Logo.png?v=1756100816'
 const PRIVACY = 'https://barilife.com/policies/privacy-policy'
 const PROVIDER_NAMES = { google: 'Google', apple: 'Apple' }
 
@@ -156,7 +156,7 @@ function render() {
       : store.state.start && !editing
         ? trackerView()
         : setupView()
-  app.innerHTML = `<header><img src="${LOGO}" alt="Bari Life" width="197" height="60" /></header><main>${view}</main>`
+  app.innerHTML = `<header><img src="${LOGO}" alt="Bari Life" width="196" height="60" /></header><main>${view}</main>`
   if (focused) document.getElementById(focused)?.focus()
 }
 
