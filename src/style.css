@@ -1,0 +1,76 @@
+/* Colors and type from the Bari Life Style Guide v1.0 */
+:root {
+  --purple: #5255a3;
+  --purple-80: #7577b5;
+  --purple-20: #dcddec;
+  --mint: #90cfad;
+  --mint-40: #d3ecde;
+  --pink: #f8ede9;
+  --white: #fff;
+  --black: #171d1a;
+  --heading: 'Prompt', Helvetica, Arial, sans-serif;
+  --body: 'Inter', Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--pink); color: var(--black); font: 400 1rem/1.5 var(--body); }
+#app { max-width: 32rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+header { margin-bottom: 1.75rem; }
+header img { display: block; width: auto; height: 60px; color: var(--purple); font: 700 1.75rem/60px var(--heading); }
+h1, h2 { font-family: var(--heading); color: var(--purple); line-height: 1.2; margin: 0; text-wrap: balance; }
+h1 { font-size: 1.875rem; font-weight: 700; }
+h2 { font-size: 1.25rem; font-weight: 500; }
+p { margin: 0; }
+a { color: var(--purple); }
+.lead { margin: .5rem 0 1.25rem; font-size: 1.0625rem; }
+.hint { font-size: .875rem; }
+.card { background: var(--white); padding: 1.25rem; }
+.field { display: block; padding: 0; font: 500 1.0625rem/1.4 var(--heading); }
+fieldset { border: 0; padding: 0; margin: 1.5rem 0; min-width: 0; }
+input[type='date'] { width: 100%; min-height: 3rem; margin-top: .5rem; padding: .5rem .75rem; font: inherit; color: inherit; background: var(--white); border: 2px solid var(--purple); border-radius: 0; }
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .75rem; }
+.choice { display: flex; align-items: center; gap: .5rem; min-height: 3rem; padding: .5rem .625rem; border: 2px solid var(--purple-20); cursor: pointer; }
+.choice:has(:checked) { border-color: var(--purple); background: var(--purple-20); }
+.choice input { width: 1.125rem; height: 1.125rem; margin: 0; flex: none; accent-color: var(--purple); }
+.button { min-height: 3rem; padding: .625rem 1.25rem; font: 500 1rem/1.3 var(--heading); color: var(--white); background: var(--purple); border: 2px solid var(--purple); border-radius: 0; cursor: pointer; }
+.button:hover { background: var(--black); border-color: var(--black); }
+form .button, .button.big { width: 100%; }
+.button.big { min-height: 4rem; font-size: 1.1875rem; }
+.button.done { color: var(--black); background: var(--mint); border-color: var(--mint); }
+.button.outline { flex: 1 1 11rem; color: var(--purple); background: var(--white); }
+.button.outline:hover { background: var(--purple-20); border-color: var(--purple); }
+.link { min-height: 2.75rem; padding: .25rem 0; font: inherit; color: var(--purple); text-decoration: underline; background: none; border: 0; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--black); outline-offset: 2px; }
+.callout { padding: 1rem 1.25rem; background: var(--mint-40); font-weight: 500; }
+.callout + .button { margin-top: .75rem; }
+.vitamins { margin-top: .875rem; }
+.calendar { margin: 1.25rem 0 2rem; padding: 1rem .75rem; }
+.calendar .hint { margin-top: .75rem; }
+.grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.heads { margin-bottom: 4px; text-align: center; font: 500 .8125rem var(--heading); color: var(--purple); }
+.day { position: relative; display: flex; align-items: flex-start; aspect-ratio: 1; min-width: 0; padding: 3px 4px; text-align: left; font: 500 .8125rem/1.2 var(--body); color: var(--black); background: var(--purple-20); border: 2px solid transparent; border-radius: 0; cursor: pointer; }
+.day:hover:enabled { border-color: var(--purple-80); }
+.day:disabled { background: var(--white); border: 1px solid var(--purple-20); cursor: default; }
+.day.marked { background: var(--mint); }
+.day.today { border-color: var(--purple); }
+.num { white-space: nowrap; }
+.num:has(b) { font-size: .625rem; line-height: 1.5; }
+.x { position: absolute; right: 6%; bottom: 4%; width: 56%; height: 56%; fill: none; stroke: var(--purple); stroke-width: 5; }
+.rewards { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; list-style: none; margin: .75rem 0 2rem; padding: 0; text-align: center; }
+.rewards span, .medal { display: grid; place-items: center; font: 700 1.125rem var(--heading); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+.rewards span { aspect-ratio: 1; color: var(--purple); background: var(--purple-20); }
+.rewards .earned span { color: var(--white); background: var(--purple); }
+.rewards small { font-size: .75rem; }
+.save { margin-top: 1.5rem; padding: 1.25rem; background: var(--mint-40); }
+.save p { margin: .25rem 0 .875rem; }
+.row { display: flex; flex-wrap: wrap; gap: .5rem; }
+.links { column-gap: 1.5rem; margin-top: .5rem; }
+dialog { width: min(24rem, calc(100% - 2rem)); padding: 2rem 1.5rem 1.5rem; text-align: center; color: var(--black); background: var(--white); border: 0; }
+dialog::backdrop { background: rgb(23 29 26 / 70%); }
+dialog h2 { font-size: 1.625rem; font-weight: 700; }
+dialog p { margin: .5rem 0 1.5rem; }
+.medal { width: 6.5rem; height: 6.5rem; margin: 0 auto 1.25rem; font-size: 2.5rem; color: var(--purple); background: var(--mint); }
+#notice:not(:empty) { position: fixed; inset: auto 1rem 1rem; max-width: 30rem; margin: 0 auto; padding: 1rem; color: var(--white); background: var(--black); }
+@media (prefers-reduced-motion: no-preference) {
+  dialog[open] .medal { animation: pop .35s ease-out; }
+  @keyframes pop { from { transform: scale(.4); } }
+}
